@@ -1,19 +1,19 @@
 {
-    "version": "0.9.0",
+    "version": "0.10.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zanza00/what-to-run/releases/download/v0.9.0/what-to-run_0.9.0_windows_amd64.zip",
+            "url": "https://github.com/zanza00/what-to-run/releases/download/v0.10.0/what-to-run_0.10.0_windows_amd64.zip",
             "bin": [
                 "wtr.exe"
             ],
-            "hash": "107e14cd53c5de3577d00cdb21f569c35749037dceebc3be84009304a1bdb70f"
+            "hash": "ef35b108d22acce19e2a3b9c3800dd814b800fcd2a3d748711f638e9a6c525a0"
         },
         "arm64": {
-            "url": "https://github.com/zanza00/what-to-run/releases/download/v0.9.0/what-to-run_0.9.0_windows_arm64.zip",
+            "url": "https://github.com/zanza00/what-to-run/releases/download/v0.10.0/what-to-run_0.10.0_windows_arm64.zip",
             "bin": [
                 "wtr.exe"
             ],
-            "hash": "0653c55e44b03dd07abafe0d45e900bdacc5da240ac04c7f0f44e7338cb96e59"
+            "hash": "39b7d0ca7fc69cef830359c7d693a943ff4a43020607fcbb6ac0809437d62260"
         }
     },
     "homepage": "https://github.com/zanza00/what-to-run",
